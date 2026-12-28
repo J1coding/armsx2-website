@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,69037,a=>{"use strict";var b=a.i(6045);let c=(0,b.createContext)("en"),d=c.Provider;a.s(["AdminLocaleProvider",0,d,"useAdminLocale",0,()=>(0,b.useContext)(c)])}]);
